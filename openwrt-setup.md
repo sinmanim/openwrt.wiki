@@ -1,7 +1,7 @@
 openwrt setup
 
 - Host OS : ubuntu 14.04 LTS(vmware), 32bit
-- openwrt ver : barrier breaker (14.07)
-- target openwrt : vmware (intel genuine, i686)
+- openwrt cross compiler ver : barrier breaker (14.07)
+- target openwrt : backfire vmware (10.03.1, intel genuine i686)
 
 

@@ -2,7 +2,9 @@ openwrt cross compiler install
 
 - dev util install : sudo apt-get install subversion build-essential libncurses5-dev zlib1g-dev gawk git ccache gettext libssl-dev xsltproc zip
 
-- get the source : git clone git://git.openwrt.org/14.07/openwrt.git
+- mkdir openwrt folder : mkdir openwrt
+
+- get the source : `cd openwrt` `git clone git://git.openwrt.org/14.07/openwrt.git`
 
 - prepare build : 
 `./scripts/feeds update -a`

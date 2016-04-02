@@ -5,8 +5,8 @@ openwrt cross compiler install
 - get the source : git clone git://git.openwrt.org/14.07/openwrt.git
 
 - prepare build : 
-> ./scripts/feeds update -a
-> ./scripts/feeds install -a
+`./scripts/feeds update -a`
+`./scripts/feeds install -a`
 
 - configure build : make prereq
 

@@ -12,7 +12,7 @@ openwrt cross compiler install
 
 - configure build : make prereq
 
-- module config : make menuconfig
+- module config : make menuconfig (save config)
 
 - run make : 
 `make `

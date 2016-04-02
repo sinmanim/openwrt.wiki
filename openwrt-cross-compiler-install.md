@@ -12,4 +12,7 @@ openwrt cross compiler install
 
 - module config : make menuconfig
 
-- run make : make or make V=s or make V=99
+- run make : 
+`make `
+`make V=s `
+`make V=99`

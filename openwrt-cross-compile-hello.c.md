@@ -1,6 +1,6 @@
 openwrt cross compile hello.c
 
-- hello.c
+- write hello.c : vim hello.c
 ```c
 #include <stdio.h>
     
